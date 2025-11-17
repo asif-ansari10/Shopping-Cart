@@ -1,0 +1,66 @@
+
+
+.pcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.pcard img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.price-row {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.rating {
+  margin-top: 5px;
+  color: #f59e0b;
+}
+
+.desc {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #333;
+}
+
+.pcard button {
+  background: #111;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 120px;
+}
+
+.pcard button:hover {
+  background: #333;
+}
+
+.pcard {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  color: black;
+  width: 100%;
+}
+
+/* Phone view fix */
+@media (max-width: 480px) {
+  .pcard img {
+    height: 220px;
+  }
+}

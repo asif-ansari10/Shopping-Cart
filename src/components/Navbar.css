@@ -1,0 +1,132 @@
+/* NAVBAR CONTAINER */
+.nav {
+  width: 100%;
+  background: #1e3a8a;  /* Beautiful modern blue */
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* DESKTOP MENU */
+.desktop {
+  display: flex;
+  gap: 25px;
+}
+
+.desktop a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.count {
+  background: white;
+  color: black;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+/* -------------------------------------- */
+/* HAMBURGER BUTTON */
+/* -------------------------------------- */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  z-index: 9999;
+}
+
+/* WHITE 3 LINES */
+.bar {
+  width: 100%;
+  height: 4px;
+  background: white !important;     /* FORCE WHITE */
+  border-radius: 5px;
+  transition: 0.3s ease-in-out;
+}
+
+/* HOVER EFFECT */
+.hamburger:hover .bar {
+  transform: scaleX(1.2);
+}
+
+/* OPEN MENU ANIMATION */
+.rotate1 {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.rotate2 {
+  transform: rotate(-45deg) translate(6px, -7px);
+}
+
+.hide {
+  opacity: 0;
+}
+
+/* -------------------------------------- */
+/* MOBILE MENU */
+/* -------------------------------------- */
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 60px;
+  background: #111;
+  padding: 20px 0;
+  text-align: center;
+  flex-direction: column;
+  gap: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.mobile-menu.show {
+  display: flex;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-menu a {
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  padding: 10px;
+}
+
+/* -------------------------------------- */
+/* RESPONSIVE */
+/* -------------------------------------- */
+
+@media (max-width: 768px) {
+  .desktop {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;   /* SHOW WHITE 3 LINES */
+  }
+}
